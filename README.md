@@ -1,2 +1,2 @@
 # CRUD-html-css-and-PHP
-Un CRUD html , css et PHP/mysql
+Base de données crée sur PHPmyadmain en local
